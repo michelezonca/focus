@@ -1,0 +1,8 @@
+{
+  "uuid": "focus@zonca.org",
+  "name": "Focus",
+  "description": "Mostra i tuoi obiettivi giornalieri e il mantra dal tray. Incolla le intenzioni del giorno e rileggile in un click.",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": ""
+}

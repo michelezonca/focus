@@ -1,0 +1,12 @@
+.focus-panel-button {
+    padding: 0 4px;
+}
+
+.focus-text {
+    max-width: 340px;
+    white-space: pre-wrap;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #f0f0f0;
+    padding: 4px 0;
+}
